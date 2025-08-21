@@ -1,0 +1,164 @@
+/* 
+    seletor universal - todas as tags 
+    Reset CSS - reinicia toas as proprieades dos elementos/tags
+*/
+
+* {
+    margin: 0; /*Zera o espaçamento interno de todas as caixas/tags */
+    padding: 0; /*Zera o espaçamento externo de todas as caixas/tags */
+    box-sizing: border-box; /* width é contado incluindo a borda da caixa */
+  }
+  body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #727272;
+  }
+  
+  .layout-grid {
+      width: 100%; /*largura da caixa div*/
+      max-width: 800px; /*limita a largura da caixa*/
+      margin: 0 auto; /*topo e baixo 0 - laterais automática*/
+      border: 3px dashed purple;
+  }
+  
+  .header-flex {
+      /* elementos ficam em linha com o flex */
+      display: flex;
+      /* alinha os elementos de acordo com a linh */
+      justify-content: space-between;
+      /* alinha os elementos em coluna - contrário de justify-content */
+      align-items: center;
+  }
+  
+  
+  header {
+     background-color: #727272; /* comentário, não é interpretado pelo navegador!! */
+  }
+  
+  
+  
+  h1 {
+    font-family: "Courier New", Courier, monospace;
+    font-weight: 100;
+    color: #e2e2e2;
+    transition: background-color 1.5s, color 0.5s;
+  }
+  
+  h1 span {
+    text-transform: uppercase;
+    color: white;
+    font-style: italic;
+    font-weight: 700;
+  }
+  
+  nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 300px;
+      height: 50px;
+  }
+  
+  a {
+      color: #e2e2e2; /* cor da fonte */
+      
+      width: 60px; /* largura da caixa do link */
+      height: 100%; /* altura da caixa do link */
+      display: flex; /* forma de apresentação da tag/link na página - padrão em linha */
+      justify-content: center; /* alinha  o conteúdo/caixas internas/filhas de acordo com a direção do flex - aqui em linha*/
+      align-items: center; /* alinha o conteúdo de no sentido contrário de align-items */
+      text-decoration: none; /* decoração do texto */
+      font-family: Verdana; /* família de fonte do link */
+      background-color: transparent;
+      font-weight: 100; /* peso da fonte - espessura */
+      transition: background-color 0.5s, color 0.5s; /* tempo de transição entre a cor de fundo atual para a nova cor */
+  }
+  
+  a:hover {
+      background-color: grey; /* cor de fundo da caixa do link ao passar do mouse */
+  }
+  
+  h1:hover{
+    color: purple;
+    background-color: transparent;
+    transition: background-color 1.5s, color 0.5s;
+    cursor: pointer;
+  }
+  
+  h1 span:hover{
+    color: purple;
+    background-color: transparent;
+    transition: background-color 1.5s, color 0.5s;
+    cursor: pointer;
+  }
+  
+  /*********MAIN*********/
+  main {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #e2e2e2;
+  }
+  
+  main section.cores-harmonia {
+    border: 2px solid orange;
+  }
+  
+  main aside.acoes-laterais {
+    border: 2px solid orange;
+  }
+  
+    main section.cores-harmonia, main aside.acoes-laterais {
+    width: 90px;
+    height: 50px;
+    }
+  
+  .main-flex {
+    height: 500px;
+    display: flex;
+    flex-direction: row; /*eixo*/
+    justify-content: space-between; /*alinha no eixo  - row*/
+    align-items: flex-start; /*alinha no contrário do eixo - column*/
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  main section.cores-harmonia{
+    width: 80%;
+    height: 500px;
+    background-color: white;
+  }
+  
+main section.cores-harmonia #img-lapis {
+  width: 100%;
+}
+
+main section.cores-harmonia h2,
+main section.cores-harmonia p {
+  margin-top: 15px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.ultimo-paragrafo {
+  margin-bottom: 30px;
+}
+
+main section.cores-harmonia p:last-of-type {
+  margin-bottom: 30px;
+}
+
+
+
+  main aside.acoes-laterais{
+    width: 15%;
+    height: 500px;
+    background-color: white;
+  }
+  
+  footer {
+    background-color: #727272;
+    color: #e2e2e2;
+    display: flex;
+    align-items: center;
+    height: 50px;
+
+  }
+  /*********FOOTER*********/  
